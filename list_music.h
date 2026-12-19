@@ -12,5 +12,3 @@ int list_insert_first(List *l, Music music);
 int list_insert_last(List *l, Music music);
 int list_remove_first(List *l, Music *music);
 int list_remove_last(List *l, Music *music);
-
-int list_skip(const List *l, Music *music);
