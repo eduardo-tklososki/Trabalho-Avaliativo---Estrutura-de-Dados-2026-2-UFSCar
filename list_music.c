@@ -68,49 +68,49 @@ int list_consult(const List *l){
 
 int list_first(const List *l, Music *music){
     if (l == NULL || l->size == 0 || music == NULL)
-        return 0;
+        return 1;
     
     *music = l->sentinel->after->music;
-    return 1;
+    return 0;
 }
 
 int list_last(const List *l, Music *music){
     if (l == NULL || l->size == 0 || music == NULL)
-        return 0;
+        return 1;
 
     *music = l->sentinel->before->music;
-    return 1;
+    return 0;
 }
 
 int list_insert_first(List *l, Music music){
-    if (l == NULL) return 0;
+    if (l == NULL) return 1;
 
     Node *new = malloc(sizeof *new);
-    if(new == NULL) return 0;
+    if(new == NULL) return 1;
 
     new->music = music;
 
     insert_inbetween(l->sentinel, l->sentinel->after, new);
     l->size++;
-    return 1;
+    return 0;
 }
 
 int list_insert_last(List *l, Music music){
-    if(l == NULL) return 0;
+    if(l == NULL) return 1;
 
     Node *new = malloc(sizeof *new);
-    if(new == NULL) return 0;
+    if(new == NULL) return 1;
 
     new->music = music;
     insert_inbetween(l->sentinel, l->sentinel->before, new);
     l->size++;
     
-    return 1;
+    return 0;
 
 } 
 
 int list_remove_first(List *l, Music *music){
-    if(l == NULL || l->size == 0 || music == NULL) return;
+    if(l == NULL || l->size == 0 || music == NULL) return 1;
 
     Node *p = l->sentinel->after;
     *music = p->music;
@@ -120,11 +120,11 @@ int list_remove_first(List *l, Music *music){
     
     l->size--;
     
-    return 1;
+    return 0;
 }
 
 int list_remove_last(List *l, Music *music){
-    if(l == NULL || l->size == 0 || music == NULL) return;
+    if(l == NULL || l->size == 0 || music == NULL) return 1;
 
     Node *p = l->sentinel->before;
     *music = p->music;
@@ -134,11 +134,5 @@ int list_remove_last(List *l, Music *music){
     
     l->size--;
     
-    return 1;
-}
-
-int list_skip(List *l, Music *music){
-    if(l == NULL || l->size <= 1 || music == NULL) return;
-
-
+    return 0;
 }
