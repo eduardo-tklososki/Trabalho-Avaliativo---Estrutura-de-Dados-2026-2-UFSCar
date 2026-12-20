@@ -2,7 +2,7 @@
   *Integrantes do Grupo:*
  - Thomaz Menezes Soares, RA: 857024
  - Raquel Mendonça Cardoso, RA: 856572
- - gente eu n sei o nome nem o ra do oli, alguem q sabe consegue por? Se ngm por eu pergunto e arrumo dps, desculpa!!
+ - Rafael Mendes Gonçalves, RA: 858827
  - Eduardo Tanaka Klososki, RA: 847160
 
 <br>
@@ -29,7 +29,7 @@
 <br>
   
 
-*A documentação completa desse Projeto está disponível em:* //AINDA FALTA FAZER ISSO GENTE EU FAÇO\
+*A documentação completa desse Projeto está disponível em:* [/docs](docs/) \
 &emsp;&emsp;Ela inclui os diagramas das Estruturas de Dados que compõem o Projeto, a descrição de cada módulo, as análises de complexidade e o Relatório Final com a conclusão.
   
   
