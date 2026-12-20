@@ -1,7 +1,7 @@
 # Trabalho Avaliativo - Estrutura de Dados 2026/2 UFSCar
   *Integrantes do Grupo:*
  - Thomaz Menezes Soares, RA: 857024
- - Raquel Mendonca Cardoso, RA: 856572
+ - Raquel Mendonça Cardoso, RA: 856572
  - gente eu n sei o nome nem o ra do oli, alguem q sabe consegue por? Se ngm por eu pergunto e arrumo dps, desculpa!!
  - Eduardo Tanaka Klososki, RA: 847160
 
