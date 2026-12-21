@@ -3,7 +3,7 @@
 #include "deque_reproducao.h"
 
 struct deque_ {
-    Music *v;
+    Track *v;
     unsigned head;
     unsigned size;
     unsigned capacity;
@@ -14,7 +14,7 @@ static unsigned idx(const struct deque_ *d, unsigned i){
 }
 
 static int resize(Deque d, unsigned new_capacity){
-    Music *novo = malloc(new_capacity * sizeof *novo);
+    Track *novo = malloc(new_capacity * sizeof *novo);
     if (novo == NULL) return 0;
 
     for (unsigned i = 0; i < d->size; i++)
@@ -75,7 +75,7 @@ long int deque_size(Deque d){
     return d == NULL ? 0 : d->size;
 }
 
-int deque_push_front(Deque d, Music m){
+int deque_push_front(Deque d, Track m){
     if (d == NULL || !grow_if_full(d)) return 0;
 
     d->head = (d->head + d->capacity - 1) % d->capacity;
@@ -84,7 +84,7 @@ int deque_push_front(Deque d, Music m){
     return 1;
 }
 
-int deque_push_back(Deque d, Music m){
+int deque_push_back(Deque d, Track m){
     if (d == NULL || !grow_if_full(d)) return 0;
 
     d->v[idx(d, d->size)] = m;
@@ -92,7 +92,7 @@ int deque_push_back(Deque d, Music m){
     return 1;
 }
 
-int deque_pop_front(Deque d, Music *m){
+int deque_pop_front(Deque d, Track *m){
     if (d == NULL || m == NULL || d->size == 0) return 0;
 
     *m = d->v[d->head];
@@ -102,7 +102,7 @@ int deque_pop_front(Deque d, Music *m){
     return 1;
 }
 
-int deque_pop_back(Deque d, Music *m){
+int deque_pop_back(Deque d, Track *m){
     if (d == NULL || m == NULL || d->size == 0) return 0;
 
     *m = d->v[idx(d, d->size - 1)];
@@ -111,14 +111,14 @@ int deque_pop_back(Deque d, Music *m){
     return 1;
 }
 
-int deque_front(Deque d, Music *m){
+int deque_front(Deque d, Track *m){
     if (d == NULL || m == NULL || d->size == 0) return 0;
 
     *m = d->v[d->head];
     return 1;
 }
 
-int deque_back(Deque d, Music *m){
+int deque_back(Deque d, Track *m){
     if (d == NULL || m == NULL || d->size == 0) return 0;
 
     *m = d->v[idx(d, d->size - 1)];
