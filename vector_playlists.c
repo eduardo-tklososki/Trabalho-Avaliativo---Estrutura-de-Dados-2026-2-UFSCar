@@ -5,20 +5,20 @@
 
 typedef struct {
     char name[101];
-    int *p;
+    List *p;
 } playlist;
 
 
-typedef struct vector_{
+struct vector_{
 	unsigned size;
 	unsigned capacity;
 	playlist *v;
-} *Vector;
+};
 
 static int resize(Vector x, unsigned capacidade){
 	playlist *novo = malloc(capacidade * sizeof *novo);
 	if (novo == NULL)
-		return 1;
+		return 0;
 
 	for (unsigned i = 0; i < x->size; i++)
 		novo[i] = x->v[i];
@@ -27,7 +27,7 @@ static int resize(Vector x, unsigned capacidade){
 	x->v = novo;
 	x->capacity = capacidade;
 
-	return 0;
+	return 1;
 }
 
 Vector vector_create(unsigned capacidade){
@@ -48,6 +48,8 @@ Vector vector_create(unsigned capacidade){
 
 void vector_destroy(Vector x){
 	if (x != NULL){
+        for (int i = 0; i < x->size; i++)
+            list_destroy(x->v[i].p);
 		free(x->v);
 		free(x);
 	}
@@ -65,49 +67,57 @@ int vector_empty(Vector x){
 	return x->size == 0;
 }
 
-int vector_consult(Vector x, unsigned i, int **val){
+int vector_consult(Vector x, unsigned i, List **val){
 	if (x == NULL || val == NULL || i >= x->size)
-		return 1;
+		return 0;
 	*val = x->v[i].p;
-	return 0;
+	return 1;
 }
 
-int vector_replace(Vector x, unsigned i, int *val, char nome[]){
+int vector_replace(Vector x, unsigned i, List *val, char nome[]){
 	if (x == NULL || nome == NULL || i >= x->size)
-		return 1;
+		return 0;
+    list_destroy(x->v[i].p);
 	x->v[i].p = val;
 	strcpy(x->v[i].name, nome);
-	return 0;
+	return 1;
 }
 
-int vector_push_back(Vector x, int *val, char nome[]){
+int vector_push_back(Vector x, List *val, char nome[]){
 	if (x == NULL || nome == NULL)
-		return 1;
+		return 0;
 	if(x->size == x->capacity)
-		if(resize(x, 2*x->capacity))
-			return 1;
+		if(!resize(x, 2*x->capacity))
+			return 0;
 
 	x->v[x->size].p = val;
 	strcpy(x->v[x->size].name, nome);
     x->size++;
 
-	return 0;
+	return 1;
 }
 
 int vector_pop_back(Vector x){
 	if (x == NULL || x->size == 0)
-		return 1;
+		return 0;
+    list_destroy(x->v[x->size-1].p);
 	x->size--;
 	if (x->capacity >= 2 && x->size <= x->capacity/4){
 		unsigned nova = x->capacity/2;
 		if (nova < 2)
 			nova = 2;
-		resize(x, nova);
+		if (!resize(x, nova))
+            return 0;
 	}
 
-	return 0;
+	return 1;
 }
 	
-
+int vector_name_consulte(Vector x, unsigned i, char nome[]){
+    if (x == NULL || nome == NULL || i >= x->size)
+        return 0;
+    strcpy(nome, x->v[i].name);
+    return 1;
+}
 
 
