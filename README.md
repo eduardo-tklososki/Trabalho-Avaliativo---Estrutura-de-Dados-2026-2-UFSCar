@@ -74,34 +74,28 @@ A janela gráfica do player será aberta com o painel de playlists à esquerda, 
 
 *NO LINUX*
 1. *Instale o compilador e o raylib* (caso ainda não tenha):
-   * *Ubuntu / Debian:*
-     bash
-     sudo apt update
+   * *Ubuntu / Debian:*\
+     sudo apt update\
      sudo apt install build-essential libraylib-dev
      
-   * *Arch Linux:*
-     bash
+   * *Arch Linux:*\
      sudo pacman -S base-devel raylib
      
-   * *Fedora:*
-     bash
+   * *Fedora:*\
      sudo dnf install gcc make raylib-devel
      
 
 2. *Organize os arquivos na mesma pasta* (main.c, ui.c, ui.h, vector_playlists.c, vector_playlists.h, list_music.c, list_music.h, deque_reproducao.c, deque_reproducao.h, pilha_historico.c, pilha_historico.h e o Makefile) e crie uma pasta assets/ com os arquivos de áudio correspondentes aos nomes definidos no catalogo.
 
 3. *Compile e execute:*
-   * Compilar:
-     bash
+   * Compilar:\
      make
      
-   * Compilar e rodar direto:
-     bash
+   * Compilar e rodar direto:\
      make run
      
-   * Limpar os arquivos .o e o executável gerado:
-     bash
-     make clean
+   * Limpar os arquivos .o e o executável gerado:\
+   make clean
 
 
   
