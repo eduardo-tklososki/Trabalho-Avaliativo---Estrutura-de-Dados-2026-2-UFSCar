@@ -25,6 +25,10 @@ typedef struct {
     bool stream_ativo;
     bool tocando;
     float volume;
+    bool criando_playlist;
+    char nova_pl_nome;
+    int nova_pl_len;
+    bool *nova_pl_selecionadas;
 } PlayerState;
 
 int player_init(PlayerState *p, Vector playlists, const FaixaInfo *catalogo, int total_catalogo);
