@@ -121,4 +121,26 @@ int vector_name_consult(Vector x, unsigned i, char *nome, size_t max_len){
     return 1;
 }
 
+int vector_remove(Vector x, unsigned i){
+    if (x == NULL || i >= x->size)
+        return 0;
 
+    if (x->v[i].p != NULL)
+        list_destroy(x->v[i].p);
+
+    for (unsigned j = i; j + 1 < x->size; j++) {
+        x->v[j] = x->v[j + 1];
+    }
+
+    x->size--;
+
+    if (x->capacity >= 2 && x->size <= x->capacity / 4) {
+        unsigned nova = x->capacity / 2;
+        if (nova < 2)
+            nova = 2;
+        if (!resize(x, nova))
+            return 0;
+    }
+
+    return 1;
+}
