@@ -197,7 +197,7 @@ void player_draw(const PlayerState *p) {
     if (total_pl <= 0) {
         DrawText("Nenhuma playlist.", 28, 75, 15, texto_sec);
     } else {
-        char nome_pl;
+        char nome_pl[101];
         for (long int i = 0; i < total_pl; i++) {
             Rectangle item = { 24, 70.0f + i * 48.0f, 212, 40 };
             bool sel = ((int)i == p->playlist_atual);
@@ -237,7 +237,7 @@ void player_draw(const PlayerState *p) {
 
     DrawRectangleRounded((Rectangle){ barra_prog.x, barra_prog.y, barra_prog.width * prog, barra_prog.height }, 0.5f, 4, destaque);
 
-    char t_atual, t_total;
+    char t_atual[16], t_total[16];
     formata_tempo(tocado, t_atual, sizeof(t_atual));
     formata_tempo(total, t_total, sizeof(t_total));
     DrawText(t_atual, 290, 326, 14, texto_sec);
