@@ -3,11 +3,11 @@
 
 #include "pilha_historico.h"
 
-typedef struct stack_{
+typedef struct stack_ *Stack{
     unsigned size;
     unsigned capacity;
     int *v;
-};
+}
 
 Stack stack_create(unsigned capacity){
     if (capacity == 0) return NULL;
