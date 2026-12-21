@@ -23,7 +23,86 @@
 <br>
 
 *Instruções de Compilação e Execução:*\
-  //Pra fazer as instruções tem q ter o projeto completo
+
+*NO WINDOWS*\
+ Para compilar e executar o Player de Música, é necessário ter um compilador GCC (MinGW no Windows) e a biblioteca raylib instalada no ambiente.
+
+
+Pré-requisitos
+
+Certifique-se de que todos os arquivos do projeto estão na mesma pasta, com os nomes originais:
+
+main.c
+
+ui.c e ui.h
+
+vector_playlists.c e vector_playlists.h
+
+list_music.c e list_music.h
+
+deque_reproducao.c e deque_reproducao.h
+
+pilha_historico.c e pilha_historico.h
+
+(Opcional: mantenha os arquivos de áudio .mp3 referenciados no catálogo da main.c na mesma pasta para reproduzir o som; caso contrário, a interface gráfica abrirá normalmente, apenas sem áudio.)
+
+Compilação (Windows / PowerShell)
+
+Abra o terminal na pasta do projeto e execute o comando abaixo (as flags da raylib devem vir sempre no final, depois dos arquivos .c):
+
+PowerShell:
+
+gcc main.c ui.c vector_playlists.c list_music.c deque_reproducao.c pilha_historico.c -o player.exe -lraylib -lopengl32 -lgdi32 -lwinmm
+
+Se a raylib estiver instalada em um diretório específico (como C:\raylib), informe os caminhos de inclusão (-I) e da biblioteca (-L) ou o arquivo libraylib.a diretamente:
+
+gcc main.c ui.c vector_playlists.c list_music.c deque_reproducao.c pilha_historico.c -o player.exe -IC:\raylib\raylib\src C:\raylib\raylib\src\libraylib.a -lopengl32 -lgdi32 -lwinmm
+
+(Caso o compilador padrão apresente erro de undefined reference, utilize o GCC que acompanha o instalador da raylib, geralmente em C:\raylib\w64devkit\bin\gcc.exe.)
+
+Execução
+
+Após a compilação gerar o executável player.exe sem erros, inicie o programa com:
+
+.\player.exe
+
+A janela gráfica do player será aberta com o painel de playlists à esquerda, os controles de reprodução ao centro e a fila/histórico à direita. 
+
+<br>
+<br>
+<br>
+
+*NO LINUX*
+1. *Instale o compilador e o raylib* (caso ainda não tenha):
+   * *Ubuntu / Debian:*
+     bash
+     sudo apt update
+     sudo apt install build-essential libraylib-dev
+     
+   * *Arch Linux:*
+     bash
+     sudo pacman -S base-devel raylib
+     
+   * *Fedora:*
+     bash
+     sudo dnf install gcc make raylib-devel
+     
+
+2. *Organize os arquivos na mesma pasta* (main.c, ui.c, ui.h, vector_playlists.c, vector_playlists.h, list_music.c, list_music.h, deque_reproducao.c, deque_reproducao.h, pilha_historico.c, pilha_historico.h e o Makefile) e crie uma pasta assets/ com os arquivos de áudio correspondentes aos nomes definidos no catalogo.
+
+3. *Compile e execute:*
+   * Compilar:
+     bash
+     make
+     
+   * Compilar e rodar direto:
+     bash
+     make run
+     
+   * Limpar os arquivos .o e o executável gerado:
+     bash
+     make clean
+
 
   
 <br>
