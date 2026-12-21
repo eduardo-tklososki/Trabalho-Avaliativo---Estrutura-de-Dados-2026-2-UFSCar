@@ -3,7 +3,7 @@
 #include "list_music.h"
 
 typedef struct node{
-    Music music;
+    Track  music;
     struct node *before;
     struct node *after;
 } Node;
@@ -24,7 +24,7 @@ List *list_create(void){
     }
 
     l->sentinel->after = l->sentinel;
-    l->sentinel->after = l->sentinel;
+    l->sentinel->before = l->sentinel;
     l->size = 0;
 
     return l;
@@ -62,11 +62,11 @@ int list_empty(const List *l){
     return l == NULL || l->size == 0;
 }
 
-int list_consult(const List *l){
+int list_size(const List *l){
     return l == NULL ? 0 : l->size;
 }
 
-int list_first(const List *l, Music *music){
+int list_first(const List *l, Track *music){
     if (l == NULL || l->size == 0 || music == NULL)
         return 0;
     
@@ -74,7 +74,7 @@ int list_first(const List *l, Music *music){
     return 1;
 }
 
-int list_last(const List *l, Music *music){
+int list_last(const List *l, Track *music){
     if (l == NULL || l->size == 0 || music == NULL)
         return 0;
 
@@ -82,7 +82,7 @@ int list_last(const List *l, Music *music){
     return 1;
 }
 
-int list_insert_first(List *l, Music music){
+int list_insert_first(List *l, Track music){
     if (l == NULL) return 0;
 
     Node *new = malloc(sizeof *new);
@@ -95,22 +95,22 @@ int list_insert_first(List *l, Music music){
     return 1;
 }
 
-int list_insert_last(List *l, Music music){
+int list_insert_last(List *l, Track music){
     if(l == NULL) return 0;
 
     Node *new = malloc(sizeof *new);
     if(new == NULL) return 0;
 
     new->music = music;
-    insert_inbetween(l->sentinel, l->sentinel->before, new);
+    insert_inbetween(l->sentinel->before, l->sentinel, new);
     l->size++;
     
     return 1;
 
 } 
 
-int list_remove_first(List *l, Music *music){
-    if(l == NULL || l->size == 0 || music == NULL) return;
+int list_remove_first(List *l, Track *music){
+    if(l == NULL || l->size == 0 || music == NULL) return 0;
 
     Node *p = l->sentinel->after;
     *music = p->music;
@@ -123,8 +123,8 @@ int list_remove_first(List *l, Music *music){
     return 1;
 }
 
-int list_remove_last(List *l, Music *music){
-    if(l == NULL || l->size == 0 || music == NULL) return;
+int list_remove_last(List *l, Track *music){
+    if(l == NULL || l->size == 0 || music == NULL) return 0;
 
     Node *p = l->sentinel->before;
     *music = p->music;
@@ -137,7 +137,7 @@ int list_remove_last(List *l, Music *music){
     return 1;
 }
 
-int list_skip(List *l, Music *music){
+    int list_skip(List *l, Track *music){
     if(l == NULL || l->size <= 1 || music == NULL) return;
 
 

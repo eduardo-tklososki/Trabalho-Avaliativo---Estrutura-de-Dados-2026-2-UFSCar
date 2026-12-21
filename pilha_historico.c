@@ -42,23 +42,25 @@ long int stack_size(Stack x){
     return x == NULL ? 0 : x->size;
 }
 
-int stack_push(Stack x, int *musica){
+int stack_push(Stack x, int musica){
     if (x == NULL || stack_full(x)) return 0;
-    x->v[x->size] = value;
+    x->v[x->size] = musica;
     x->size++;
     return 1;
 
 }
 
-int stack_pop(Stack x, int *musica){
-    if (!stack_top(x, value)) return 0;
-    x->size--;
+nt stack_top(Stack x, int *musica){
+    if (x == NULL || musica == NULL || stack_empty(x)) return 0;
+    *musica = x->v[x->size-1];
     return 1;
 }
 
+
 int stack_pop(Stack x, int *musica){
-    if (x == NULL || value == NULL || stack_empty(x)) return 0;
-    *value = x->v[x->size - 1];
+    if (!stack_top(x, musica)) return 0;
+    x->size--;
     return 1;
+}
 
 }
