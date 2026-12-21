@@ -62,7 +62,7 @@ int list_empty(const List *l){
     return l == NULL || l->size == 0;
 }
 
-int list_size(const List *l){
+int list_consult(const List *l){
     return l == NULL ? 0 : l->size;
 }
 
