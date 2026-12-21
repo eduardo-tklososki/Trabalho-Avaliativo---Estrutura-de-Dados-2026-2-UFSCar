@@ -74,16 +74,17 @@ int vector_consult(Vector x, unsigned i, List **val){
 	return 1;
 }
 
-int vector_replace(Vector x, unsigned i, List *val, char nome[]){
+int vector_replace(Vector x, unsigned i, List *val, const char *nome){
 	if (x == NULL || nome == NULL || i >= x->size)
 		return 0;
-    list_destroy(x->v[i].p);
+	if (x->v[i].p != val)
+    	list_destroy(x->v[i].p);
 	x->v[i].p = val;
-	strcpy(x->v[i].name, nome);
+	snprintf(x->v[i].name, sizeof x->v[i].name, "%s", nome);
 	return 1;
 }
 
-int vector_push_back(Vector x, List *val, char nome[]){
+int vector_push_back(Vector x, List *val, const char *nome){
 	if (x == NULL || nome == NULL)
 		return 0;
 	if(x->size == x->capacity)
@@ -91,8 +92,8 @@ int vector_push_back(Vector x, List *val, char nome[]){
 			return 0;
 
 	x->v[x->size].p = val;
-	strcpy(x->v[x->size].name, nome);
-    x->size++;
+	snprintf(x->v[x->size].name, sizeof x->v[x->size].name, "%s", nome);   
+	x->size++;
 
 	return 1;
 }
@@ -113,10 +114,10 @@ int vector_pop_back(Vector x){
 	return 1;
 }
 	
-int vector_name_consulte(Vector x, unsigned i, char nome[]){
-    if (x == NULL || nome == NULL || i >= x->size)
+int vector_name_consult(Vector x, unsigned i, char *nome, size_t max_len){
+    if (x == NULL || nome == NULL || i >= x->size || max_len == 0)
         return 0;
-    strcpy(nome, x->v[i].name);
+    snprintf(nome, max_len, "%s", x->v[i].name);
     return 1;
 }
 
