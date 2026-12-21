@@ -136,9 +136,3 @@ int list_remove_last(List *l, Track *music){
     
     return 1;
 }
-
-    int list_skip(List *l, Track *music){
-    if(l == NULL || l->size <= 1 || music == NULL) return;
-
-
-}
