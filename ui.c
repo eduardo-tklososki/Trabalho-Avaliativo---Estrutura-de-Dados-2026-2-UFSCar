@@ -15,7 +15,7 @@ static void limpar_stream(PlayerState *p) {
     p->tocando = false;
 }
 
-static void tocar_faixa(PlayerState *p, int id) {
+static void tocar_faixa(PlayerState *p, Track id) {
     if (id < 0 || id >= p->total_catalogo) return;
 
     limpar_stream(p);
@@ -34,7 +34,7 @@ static void tocar_faixa(PlayerState *p, int id) {
 static void proxima_faixa(PlayerState *p) {
     Track prox;
     if (!deque_empty(p->fila) && deque_pop_front(p->fila, &prox)) {
-        if (p->faixa_atual != -1 && !stack_full(p->historico)) {
+        if (p->faixa_atual != -1) {
             stack_push(p->historico, p->faixa_atual);
         }
         tocar_faixa(p, prox);
@@ -45,7 +45,7 @@ static void proxima_faixa(PlayerState *p) {
 }
 
 static void faixa_anterior(PlayerState *p) {
-    int ant;
+    Track ant;
     if (!stack_empty(p->historico) && stack_pop(p->historico, &ant)) {
         if (p->faixa_atual != -1) {
             deque_push_front(p->fila, p->faixa_atual);
@@ -197,7 +197,7 @@ void player_draw(const PlayerState *p) {
     if (total_pl <= 0) {
         DrawText("Nenhuma playlist.", 28, 75, 15, texto_sec);
     } else {
-        char nome_pl[101];
+        char nome_pl;
         for (long int i = 0; i < total_pl; i++) {
             Rectangle item = { 24, 70.0f + i * 48.0f, 212, 40 };
             bool sel = ((int)i == p->playlist_atual);
@@ -207,7 +207,7 @@ void player_draw(const PlayerState *p) {
             Color cor_txt = sel ? fundo : texto;
 
             DrawRectangleRounded(item, 0.2f, 6, cor_item);
-            if (vector_name_consult(p->playlists, (unsigned)i, nome_pl)) {
+            if (vector_name_consult(p->playlists, (unsigned)i, nome_pl, sizeof(nome_pl))) {
                 DrawText(nome_pl, (int)item.x + 12, (int)item.y + 11, 16, cor_txt);
             }
         }
@@ -237,7 +237,7 @@ void player_draw(const PlayerState *p) {
 
     DrawRectangleRounded((Rectangle){ barra_prog.x, barra_prog.y, barra_prog.width * prog, barra_prog.height }, 0.5f, 4, destaque);
 
-    char t_atual[16], t_total[16];
+    char t_atual, t_total;
     formata_tempo(tocado, t_atual, sizeof(t_atual));
     formata_tempo(total, t_total, sizeof(t_total));
     DrawText(t_atual, 290, 326, 14, texto_sec);
