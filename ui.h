@@ -26,7 +26,7 @@ typedef struct {
     bool tocando;
     float volume;
     bool criando_playlist;
-    char nova_pl_nome;
+    char nova_pl_nome[101];
     int nova_pl_len;
     bool *nova_pl_selecionadas;
 } PlayerState;
