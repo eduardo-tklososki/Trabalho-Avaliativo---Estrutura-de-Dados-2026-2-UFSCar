@@ -20,7 +20,7 @@ typedef struct {
     const FaixaInfo *catalogo;
     int total_catalogo;
     int playlist_atual;
-    int faixa_atual;
+    Track faixa_atual;
     Music stream;
     bool stream_ativo;
     bool tocando;
