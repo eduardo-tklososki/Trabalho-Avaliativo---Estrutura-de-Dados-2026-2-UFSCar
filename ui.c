@@ -103,7 +103,7 @@ static void carregar_playlist(PlayerState *p, unsigned indice) {
 
 static List *encontrar_favoritas(const PlayerState *p) {
     long int total = vector_size(p->playlists);
-    char nome;
+    char nome[101];
     for (long int i = 0; i < total; i++) {
         if (vector_name_consult(p->playlists, (unsigned)i, nome, sizeof(nome))) {
             if (strcmp(nome, "Favoritas") == 0) {
@@ -183,7 +183,7 @@ int player_init(PlayerState *p, Vector playlists, const FaixaInfo *catalogo, int
     p->tocando = false;
     p->volume = 0.8f;
     p->criando_playlist = false;
-    p->nova_pl_nome = '\0';
+    p->nova_pl_nome[0] = '\0';
     p->nova_pl_len = 0;
 
     return 1;
@@ -266,7 +266,7 @@ void player_update(PlayerState *p) {
     Rectangle btn_nova_pl = { 24, 490, 212, 36 };
     if (clicou(btn_nova_pl, mouse)) {
         p->criando_playlist = true;
-        p->nova_pl_nome = '\0';
+        p->nova_pl_nome[0] = '\0';
         p->nova_pl_len = 0;
         memset(p->nova_pl_selecionadas, 0, (size_t)p->total_catalogo * sizeof(bool));
         return;
@@ -331,7 +331,7 @@ void player_draw(const PlayerState *p) {
     if (total_pl <= 0) {
         DrawText("Nenhuma playlist.", 28, 75, 15, texto_sec);
     } else {
-        char nome_pl;
+        char nome_pl[101];
         for (long int i = 0; i < total_pl && i < 8; i++) {
             Rectangle item = { 24, 70.0f + i * 48.0f, 212, 40 };
             bool sel = ((int)i == p->playlist_atual);
@@ -376,7 +376,7 @@ void player_draw(const PlayerState *p) {
 
     DrawRectangleRounded((Rectangle){ barra_prog.x, barra_prog.y, barra_prog.width * prog, barra_prog.height }, 0.5f, 4, destaque);
 
-    char t_atual, t_total;
+    char t_atual[16], t_total[16];
     formata_tempo(tocado, t_atual, sizeof(t_atual));
     formata_tempo(total, t_total, sizeof(t_total));
     DrawText(t_atual, 290, 326, 14, texto_sec);
