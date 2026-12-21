@@ -15,5 +15,6 @@ int vector_replace(Vector x, unsigned i, List *val, const char *nome);
 int vector_push_back(Vector x, List *val, const char *nome);
 int vector_pop_back(Vector x);
 int vector_name_consult(Vector x, unsigned i, char *nome, size_t max_len);
+int vector_remove(Vector x, unsigned i);
 
 #endif
