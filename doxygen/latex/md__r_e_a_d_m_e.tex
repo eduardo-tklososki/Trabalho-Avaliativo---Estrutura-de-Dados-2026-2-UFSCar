@@ -1,0 +1,106 @@
+\chapter{Trabalho Avaliativo -\/ Estrutura de Dados 2026/\+2 UFSCar }
+\hypertarget{md__r_e_a_d_m_e}{}\label{md__r_e_a_d_m_e}\index{Trabalho Avaliativo -\/ Estrutura de Dados 2026/2 UFSCar@{Trabalho Avaliativo -\/ Estrutura de Dados 2026/2 UFSCar}}
+\label{md__r_e_a_d_m_e_autotoc_md0}%
+\Hypertarget{md__r_e_a_d_m_e_autotoc_md0}%
+
+
+{\itshape Integrantes do Grupo:}
+\begin{DoxyItemize}
+\item Thomaz Menezes Soares, RA: 857024
+\item Raquel Mendonça Cardoso, RA: 856572
+\item Rafael Mendes Gonçalves, RA: 858827
+\item Eduardo Tanaka Klososki, RA: 847160
+\end{DoxyItemize}
+
+~\newline
+
+
+{\itshape Descrição:}\textbackslash{} \quad{}\quad{}O Projeto consiste na criação e elaboração de um Player de Música, onde se é possível reproduzir músicas a partir de arquivos de áudio, organizá-\/las em playlists, e consultar as músicas previamente tocadas e as futuramente na lista. Todo o gerenciamento das funções préviamente descritas é feito a partir de estruturas de dados, sendo utilizados {\itshape vetores dinâmicos}, {\itshape listas duplamente encadeadas, circulares e com sentinela}, {\itshape pilhas} e {\itshape deques} em seu funcionamento.
+
+~\newline
+
+
+{\itshape A interface inicial consiste em:}
+\begin{DoxyItemize}
+\item Tocar todas as músicas
+\item Criar Playlists
+\item Acessar a lista de Playlists
+\item Consultar o Histórico de Reprodução
+\item Acessar a Fila de Reprodução
+\end{DoxyItemize}
+
+~\newline
+
+
+{\itshape Instruções de Compilação e Execução:}\textbackslash{}
+
+{\itshape NO WINDOWS}\textbackslash{} Para compilar e executar o Player de Música, é necessário ter um compilador GCC (Min\+GW no Windows) e a biblioteca raylib instalada no ambiente.
+
+Pré-\/requisitos
+
+Certifique-\/se de que todos os arquivos do projeto estão na mesma pasta, com os nomes originais:
+
+\doxylink{main_8c}{main.\+c}
+
+\doxylink{ui_8c}{ui.\+c} e \doxylink{ui_8h}{ui.\+h}
+
+\doxylink{vector__playlists_8c}{vector\+\_\+playlists.\+c} e \doxylink{vector__playlists_8h}{vector\+\_\+playlists.\+h}
+
+\doxylink{list__music_8c}{list\+\_\+music.\+c} e \doxylink{list__music_8h}{list\+\_\+music.\+h}
+
+\doxylink{deque__reproducao_8c}{deque\+\_\+reproducao.\+c} e \doxylink{deque__reproducao_8h}{deque\+\_\+reproducao.\+h}
+
+\doxylink{pilha__historico_8c}{pilha\+\_\+historico.\+c} e \doxylink{pilha__historico_8h}{pilha\+\_\+historico.\+h}
+
+(Opcional: mantenha os arquivos de áudio .mp3 referenciados no catálogo da \doxylink{main_8c}{main.\+c} na mesma pasta para reproduzir o som; caso contrário, a interface gráfica abrirá normalmente, apenas sem áudio.)
+
+Compilação (Windows / Power\+Shell)
+
+Abra o terminal na pasta do projeto e execute o comando abaixo (as flags da raylib devem vir sempre no final, depois dos arquivos .c):
+
+Power\+Shell:
+
+gcc \doxylink{main_8c}{main.\+c} \doxylink{ui_8c}{ui.\+c} \doxylink{vector__playlists_8c}{vector\+\_\+playlists.\+c} \doxylink{list__music_8c}{list\+\_\+music.\+c} \doxylink{deque__reproducao_8c}{deque\+\_\+reproducao.\+c} \doxylink{pilha__historico_8c}{pilha\+\_\+historico.\+c} -\/o player.\+exe -\/lraylib -\/lopengl32 -\/lgdi32 -\/lwinmm
+
+Se a raylib estiver instalada em um diretório específico (como C:\textbackslash{}raylib), informe os caminhos de inclusão (-\/I) e da biblioteca (-\/L) ou o arquivo libraylib.\+a diretamente:
+
+gcc \doxylink{main_8c}{main.\+c} \doxylink{ui_8c}{ui.\+c} \doxylink{vector__playlists_8c}{vector\+\_\+playlists.\+c} \doxylink{list__music_8c}{list\+\_\+music.\+c} \doxylink{deque__reproducao_8c}{deque\+\_\+reproducao.\+c} \doxylink{pilha__historico_8c}{pilha\+\_\+historico.\+c} -\/o player.\+exe -\/IC:\textbackslash{}raylib\textbackslash{}raylib\textbackslash{}src C:\textbackslash{}raylib\textbackslash{}raylib\textbackslash{}src\textbackslash{}libraylib.a -\/lopengl32 -\/lgdi32 -\/lwinmm
+
+(Caso o compilador padrão apresente erro de undefined reference, utilize o GCC que acompanha o instalador da raylib, geralmente em C:\textbackslash{}raylib\textbackslash{}w64devkit\textbackslash{}bin\textbackslash{}gcc.exe.)
+
+Execução
+
+Após a compilação gerar o executável player.\+exe sem erros, inicie o programa com:
+
+.\textbackslash{}player.exe
+
+A janela gráfica do player será aberta com o painel de playlists à esquerda, os controles de reprodução ao centro e a fila/\+histórico à direita.
+
+~\newline
+ ~\newline
+ ~\newline
+
+
+{\itshape NO LINUX}
+\begin{DoxyEnumerate}
+\item {\itshape Instale o compilador e o raylib} (caso ainda não tenha):
+\begin{DoxyItemize}
+\item {\itshape Ubuntu / Debian:} bash sudo apt update sudo apt install build-\/essential libraylib-\/dev
+\item {\itshape Arch Linux:} bash sudo pacman -\/S base-\/devel raylib
+\item {\itshape Fedora:} bash sudo dnf install gcc make raylib-\/devel
+\end{DoxyItemize}
+\item {\itshape Organize os arquivos na mesma pasta} (\doxylink{main_8c}{main.\+c}, \doxylink{ui_8c}{ui.\+c}, \doxylink{ui_8h}{ui.\+h}, \doxylink{vector__playlists_8c}{vector\+\_\+playlists.\+c}, \doxylink{vector__playlists_8h}{vector\+\_\+playlists.\+h}, \doxylink{list__music_8c}{list\+\_\+music.\+c}, \doxylink{list__music_8h}{list\+\_\+music.\+h}, \doxylink{deque__reproducao_8c}{deque\+\_\+reproducao.\+c}, \doxylink{deque__reproducao_8h}{deque\+\_\+reproducao.\+h}, \doxylink{pilha__historico_8c}{pilha\+\_\+historico.\+c}, \doxylink{pilha__historico_8h}{pilha\+\_\+historico.\+h} e o Makefile) e crie uma pasta assets/ com os arquivos de áudio correspondentes aos nomes definidos no catalogo.
+\item {\itshape Compile e execute:}
+\begin{DoxyItemize}
+\item Compilar: bash make
+\item Compilar e rodar direto: bash make run
+\item Limpar os arquivos .o e o executável gerado: bash make clean
+\end{DoxyItemize}
+\end{DoxyEnumerate}
+
+~\newline
+
+
+{\itshape A documentação completa desse Projeto está disponível em:} \href{docs/}{\texttt{/\+docs}} \textbackslash{} \quad{}\quad{}Ela inclui os diagramas das Estruturas de Dados que compõem o Projeto, a descrição de cada módulo, as análises de complexidade e o Relatório Final com a conclusão.
+
+{\itshape Histórico de desenvolvimento:}\textbackslash{} \quad{}\quad{}O desenvolvimento pode ser acompanhado pelo histórico de commits e pelas issues/\+pull requests deste repositório. 

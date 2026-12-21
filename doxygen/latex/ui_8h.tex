@@ -1,0 +1,54 @@
+\doxysection{ui.\+h File Reference}
+\hypertarget{ui_8h}{}\label{ui_8h}\index{ui.h@{ui.h}}
+{\ttfamily \+\#include "{}raylib.\+h"{}}\newline
+{\ttfamily \+\#include "{}vector\+\_\+playlists.\+h"{}}\newline
+{\ttfamily \+\#include "{}list\+\_\+music.\+h"{}}\newline
+{\ttfamily \+\#include "{}deque\+\_\+reproducao.\+h"{}}\newline
+{\ttfamily \+\#include "{}pilha\+\_\+historico.\+h"{}}\newline
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_faixa_info}{Faixa\+Info}}
+\item 
+struct \doxymbox{\hyperlink{struct_player_state}{Player\+State}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \doxymbox{\hyperlink{ui_8h_a1c6aa8d05852a313f990a99156702de3}{player\+\_\+init}} (\doxymbox{\hyperlink{struct_player_state}{Player\+State}} \texorpdfstring{$\ast$}{*}p, \doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} playlists, const \doxymbox{\hyperlink{struct_faixa_info}{Faixa\+Info}} \texorpdfstring{$\ast$}{*}catalogo, int total\+\_\+catalogo)
+\item 
+void \doxymbox{\hyperlink{ui_8h_a67f0f67a4feaf181c0777b468a72b514}{player\+\_\+update}} (\doxymbox{\hyperlink{struct_player_state}{Player\+State}} \texorpdfstring{$\ast$}{*}p)
+\item 
+void \doxymbox{\hyperlink{ui_8h_ab0bae7aaa03c19c95c69baf6c87349a0}{player\+\_\+draw}} (const \doxymbox{\hyperlink{struct_player_state}{Player\+State}} \texorpdfstring{$\ast$}{*}p)
+\item 
+void \doxymbox{\hyperlink{ui_8h_a36ff585d70fb20594d8cee930cc3b8b6}{player\+\_\+destroy}} (\doxymbox{\hyperlink{struct_player_state}{Player\+State}} \texorpdfstring{$\ast$}{*}p)
+\end{DoxyCompactItemize}
+
+
+\label{ui_8h_doc-func-members}
+\Hypertarget{ui_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{ui_8h_a36ff585d70fb20594d8cee930cc3b8b6}\index{ui.h@{ui.h}!player\_destroy@{player\_destroy}}
+\index{player\_destroy@{player\_destroy}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{player\_destroy()}{player\_destroy()}}
+{\footnotesize\ttfamily \label{ui_8h_a36ff585d70fb20594d8cee930cc3b8b6} 
+void player\+\_\+destroy (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{struct_player_state}{Player\+State}} \texorpdfstring{$\ast$}{*}}]{p}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_ab0bae7aaa03c19c95c69baf6c87349a0}\index{ui.h@{ui.h}!player\_draw@{player\_draw}}
+\index{player\_draw@{player\_draw}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{player\_draw()}{player\_draw()}}
+{\footnotesize\ttfamily \label{ui_8h_ab0bae7aaa03c19c95c69baf6c87349a0} 
+void player\+\_\+draw (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{struct_player_state}{Player\+State}} \texorpdfstring{$\ast$}{*}}]{p}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_a1c6aa8d05852a313f990a99156702de3}\index{ui.h@{ui.h}!player\_init@{player\_init}}
+\index{player\_init@{player\_init}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{player\_init()}{player\_init()}}
+{\footnotesize\ttfamily \label{ui_8h_a1c6aa8d05852a313f990a99156702de3} 
+int player\+\_\+init (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{struct_player_state}{Player\+State}} \texorpdfstring{$\ast$}{*}}]{p}{, }\item[{\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}}]{playlists}{, }\item[{const \doxymbox{\hyperlink{struct_faixa_info}{Faixa\+Info}} \texorpdfstring{$\ast$}{*}}]{catalogo}{, }\item[{int}]{total\+\_\+catalogo}{}\end{DoxyParamCaption})}
+
+\Hypertarget{ui_8h_a67f0f67a4feaf181c0777b468a72b514}\index{ui.h@{ui.h}!player\_update@{player\_update}}
+\index{player\_update@{player\_update}!ui.h@{ui.h}}
+\doxysubsubsection{\texorpdfstring{player\_update()}{player\_update()}}
+{\footnotesize\ttfamily \label{ui_8h_a67f0f67a4feaf181c0777b468a72b514} 
+void player\+\_\+update (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{struct_player_state}{Player\+State}} \texorpdfstring{$\ast$}{*}}]{p}{}\end{DoxyParamCaption})}
+

@@ -1,0 +1,115 @@
+\doxysection{deque\+\_\+reproducao.\+h File Reference}
+\hypertarget{deque__reproducao_8h}{}\label{deque__reproducao_8h}\index{deque\_reproducao.h@{deque\_reproducao.h}}
+{\ttfamily \+\#include "{}list\+\_\+music.\+h"{}}\newline
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef struct \doxymbox{\hyperlink{structdeque__}{deque\_}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} \doxymbox{\hyperlink{deque__reproducao_8h_a07696b186a4b987f55165f49165bf6eb}{deque\+\_\+create}} (unsigned capacity)
+\item 
+void \doxymbox{\hyperlink{deque__reproducao_8h_a7b6d8ad2306a6ca8043703ef39d767be}{deque\+\_\+destroy}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d)
+\item 
+void \doxymbox{\hyperlink{deque__reproducao_8h_af44bf72ee1e2932ac711f110e7199c01}{deque\+\_\+clear}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d)
+\item 
+int \doxymbox{\hyperlink{deque__reproducao_8h_a543e189860444035cf64da82a77c6105}{deque\+\_\+empty}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d)
+\item 
+long int \doxymbox{\hyperlink{deque__reproducao_8h_a3c506062c2cc43db8023aa61f1bdaed8}{deque\+\_\+size}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d)
+\item 
+int \doxymbox{\hyperlink{deque__reproducao_8h_acb0703fd36be02bd357fe92a3e91b478}{deque\+\_\+push\+\_\+front}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} m)
+\item 
+int \doxymbox{\hyperlink{deque__reproducao_8h_a6ef617b6ab10f520afd4fb75fe03aeb2}{deque\+\_\+push\+\_\+back}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} m)
+\item 
+int \doxymbox{\hyperlink{deque__reproducao_8h_a3c8e7607063083fbcb9f772a9beacb04}{deque\+\_\+pop\+\_\+front}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}m)
+\item 
+int \doxymbox{\hyperlink{deque__reproducao_8h_a93958b6f09ba85e0a29707e20cc6d6fb}{deque\+\_\+pop\+\_\+back}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}m)
+\item 
+int \doxymbox{\hyperlink{deque__reproducao_8h_ad0f62acd0dafe08703136832e461a9f6}{deque\+\_\+front}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}m)
+\item 
+int \doxymbox{\hyperlink{deque__reproducao_8h_a8538faccb08d279e07831f1926f596b7}{deque\+\_\+back}} (\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} d, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}m)
+\end{DoxyCompactItemize}
+
+
+\label{deque__reproducao_8h_doc-typedef-members}
+\Hypertarget{deque__reproducao_8h_doc-typedef-members}
+\doxysubsection{Typedef Documentation}
+\Hypertarget{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}\index{deque\_reproducao.h@{deque\_reproducao.h}!Deque@{Deque}}
+\index{Deque@{Deque}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{Deque}{Deque}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72} 
+typedef struct \doxymbox{\hyperlink{structdeque__}{deque\_}}\texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}
+
+
+
+\label{deque__reproducao_8h_doc-func-members}
+\Hypertarget{deque__reproducao_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{deque__reproducao_8h_a8538faccb08d279e07831f1926f596b7}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_back@{deque\_back}}
+\index{deque\_back@{deque\_back}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_back()}{deque\_back()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_a8538faccb08d279e07831f1926f596b7} 
+int deque\+\_\+back (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_af44bf72ee1e2932ac711f110e7199c01}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_clear@{deque\_clear}}
+\index{deque\_clear@{deque\_clear}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_clear()}{deque\_clear()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_af44bf72ee1e2932ac711f110e7199c01} 
+void deque\+\_\+clear (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_a07696b186a4b987f55165f49165bf6eb}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_create@{deque\_create}}
+\index{deque\_create@{deque\_create}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_create()}{deque\_create()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_a07696b186a4b987f55165f49165bf6eb} 
+\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}} deque\+\_\+create (\begin{DoxyParamCaption}\item[{unsigned}]{capacity}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_a7b6d8ad2306a6ca8043703ef39d767be}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_destroy@{deque\_destroy}}
+\index{deque\_destroy@{deque\_destroy}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_destroy()}{deque\_destroy()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_a7b6d8ad2306a6ca8043703ef39d767be} 
+void deque\+\_\+destroy (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_a543e189860444035cf64da82a77c6105}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_empty@{deque\_empty}}
+\index{deque\_empty@{deque\_empty}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_empty()}{deque\_empty()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_a543e189860444035cf64da82a77c6105} 
+int deque\+\_\+empty (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_ad0f62acd0dafe08703136832e461a9f6}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_front@{deque\_front}}
+\index{deque\_front@{deque\_front}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_front()}{deque\_front()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_ad0f62acd0dafe08703136832e461a9f6} 
+int deque\+\_\+front (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_a93958b6f09ba85e0a29707e20cc6d6fb}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_pop\_back@{deque\_pop\_back}}
+\index{deque\_pop\_back@{deque\_pop\_back}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_pop\_back()}{deque\_pop\_back()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_a93958b6f09ba85e0a29707e20cc6d6fb} 
+int deque\+\_\+pop\+\_\+back (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_a3c8e7607063083fbcb9f772a9beacb04}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_pop\_front@{deque\_pop\_front}}
+\index{deque\_pop\_front@{deque\_pop\_front}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_pop\_front()}{deque\_pop\_front()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_a3c8e7607063083fbcb9f772a9beacb04} 
+int deque\+\_\+pop\+\_\+front (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{m}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_a6ef617b6ab10f520afd4fb75fe03aeb2}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_push\_back@{deque\_push\_back}}
+\index{deque\_push\_back@{deque\_push\_back}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_push\_back()}{deque\_push\_back()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_a6ef617b6ab10f520afd4fb75fe03aeb2} 
+int deque\+\_\+push\+\_\+back (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}}}]{m}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_acb0703fd36be02bd357fe92a3e91b478}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_push\_front@{deque\_push\_front}}
+\index{deque\_push\_front@{deque\_push\_front}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_push\_front()}{deque\_push\_front()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_acb0703fd36be02bd357fe92a3e91b478} 
+int deque\+\_\+push\+\_\+front (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}}}]{m}{}\end{DoxyParamCaption})}
+
+\Hypertarget{deque__reproducao_8h_a3c506062c2cc43db8023aa61f1bdaed8}\index{deque\_reproducao.h@{deque\_reproducao.h}!deque\_size@{deque\_size}}
+\index{deque\_size@{deque\_size}!deque\_reproducao.h@{deque\_reproducao.h}}
+\doxysubsubsection{\texorpdfstring{deque\_size()}{deque\_size()}}
+{\footnotesize\ttfamily \label{deque__reproducao_8h_a3c506062c2cc43db8023aa61f1bdaed8} 
+long int deque\+\_\+size (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{deque__reproducao_8h_a882f97320a97657d2872e0f09daf4a72}{Deque}}}]{d}{}\end{DoxyParamCaption})}
+

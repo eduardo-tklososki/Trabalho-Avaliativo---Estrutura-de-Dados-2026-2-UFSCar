@@ -1,0 +1,24 @@
+\doxysection{vector\+\_\+playlists.\+h}
+\hypertarget{vector__playlists_8h_source}{}\label{vector__playlists_8h_source}\doxymbox{\hyperlink{vector__playlists_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ VECTOR\_PLAYLISTS\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ VECTOR\_PLAYLISTS\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <stddef.h>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{list__music_8h}{list\_music.h}}"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structvector__}{vector\_}}\ *\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}};}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}\ \doxymbox{\hyperlink{vector__playlists_8c_ab784ca1313b35820c6e4c79863fe00a1}{vector\_create}}(\textcolor{keywordtype}{unsigned}\ capacidade);}
+\DoxyCodeLine{00010\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{vector__playlists_8c_af4b2341ad5d05d2c1b058181c71756c8}{vector\_destroy}}(\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}\ x);}
+\DoxyCodeLine{00011\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{vector__playlists_8c_a9f24085fa818dd9b2a341767e33a6722}{vector\_size}}(\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}\ x);}
+\DoxyCodeLine{00012\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{vector__playlists_8c_a8d97d163b0b26489162bc45aeb30d797}{vector\_empty}}(\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}\ x);}
+\DoxyCodeLine{00013\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{vector__playlists_8c_a9e2c71e04914ec3334b573bd230cb7c2}{vector\_consult}}(\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}\ x,\ \textcolor{keywordtype}{unsigned}\ i,\ \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}}\ **val);}
+\DoxyCodeLine{00014\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{vector__playlists_8c_aa8c77c3528883e07f0bc21cb2dbd1fd9}{vector\_replace}}(\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}\ x,\ \textcolor{keywordtype}{unsigned}\ i,\ \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}}\ *val,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *nome);}
+\DoxyCodeLine{00015\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{vector__playlists_8c_a8b1d850527018cd02b620f3fa7b76c98}{vector\_push\_back}}(\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}\ x,\ \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}}\ *val,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *nome);}
+\DoxyCodeLine{00016\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{vector__playlists_8c_a4c4076abcd2a20829e86118e7c5b5181}{vector\_pop\_back}}(\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}\ x);}
+\DoxyCodeLine{00017\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{vector__playlists_8c_a8125f69dd8667557853e4e07f58a93bd}{vector\_name\_consult}}(\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}\ x,\ \textcolor{keywordtype}{unsigned}\ i,\ \textcolor{keywordtype}{char}\ *nome,\ \textcolor{keywordtype}{size\_t}\ max\_len);}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

@@ -1,0 +1,93 @@
+\doxysection{vector\+\_\+playlists.\+c File Reference}
+\hypertarget{vector__playlists_8c}{}\label{vector__playlists_8c}\index{vector\_playlists.c@{vector\_playlists.c}}
+{\ttfamily \+\#include $<$stdio.\+h$>$}\newline
+{\ttfamily \+\#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \+\#include $<$string.\+h$>$}\newline
+{\ttfamily \+\#include "{}vector\+\_\+playlists.\+h"{}}\newline
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{structplaylist}{playlist}}
+\item 
+struct \doxymbox{\hyperlink{structvector__}{vector\_}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} \doxymbox{\hyperlink{vector__playlists_8c_ab784ca1313b35820c6e4c79863fe00a1}{vector\+\_\+create}} (unsigned capacidade)
+\item 
+void \doxymbox{\hyperlink{vector__playlists_8c_af4b2341ad5d05d2c1b058181c71756c8}{vector\+\_\+destroy}} (\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} x)
+\item 
+long int \doxymbox{\hyperlink{vector__playlists_8c_a9f24085fa818dd9b2a341767e33a6722}{vector\+\_\+size}} (\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} x)
+\item 
+int \doxymbox{\hyperlink{vector__playlists_8c_a8d97d163b0b26489162bc45aeb30d797}{vector\+\_\+empty}} (\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} x)
+\item 
+int \doxymbox{\hyperlink{vector__playlists_8c_a9e2c71e04914ec3334b573bd230cb7c2}{vector\+\_\+consult}} (\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} x, unsigned i, \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}val)
+\item 
+int \doxymbox{\hyperlink{vector__playlists_8c_aa8c77c3528883e07f0bc21cb2dbd1fd9}{vector\+\_\+replace}} (\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} x, unsigned i, \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}val, const char \texorpdfstring{$\ast$}{*}nome)
+\item 
+int \doxymbox{\hyperlink{vector__playlists_8c_a8b1d850527018cd02b620f3fa7b76c98}{vector\+\_\+push\+\_\+back}} (\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} x, \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}val, const char \texorpdfstring{$\ast$}{*}nome)
+\item 
+int \doxymbox{\hyperlink{vector__playlists_8c_a4c4076abcd2a20829e86118e7c5b5181}{vector\+\_\+pop\+\_\+back}} (\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} x)
+\item 
+int \doxymbox{\hyperlink{vector__playlists_8c_a8125f69dd8667557853e4e07f58a93bd}{vector\+\_\+name\+\_\+consult}} (\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} x, unsigned i, char \texorpdfstring{$\ast$}{*}nome, size\+\_\+t max\+\_\+len)
+\end{DoxyCompactItemize}
+
+
+\label{vector__playlists_8c_doc-func-members}
+\Hypertarget{vector__playlists_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{vector__playlists_8c_a9e2c71e04914ec3334b573bd230cb7c2}\index{vector\_playlists.c@{vector\_playlists.c}!vector\_consult@{vector\_consult}}
+\index{vector\_consult@{vector\_consult}!vector\_playlists.c@{vector\_playlists.c}}
+\doxysubsubsection{\texorpdfstring{vector\_consult()}{vector\_consult()}}
+{\footnotesize\ttfamily \label{vector__playlists_8c_a9e2c71e04914ec3334b573bd230cb7c2} 
+int vector\+\_\+consult (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}}]{x}{, }\item[{unsigned}]{i}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{val}{}\end{DoxyParamCaption})}
+
+\Hypertarget{vector__playlists_8c_ab784ca1313b35820c6e4c79863fe00a1}\index{vector\_playlists.c@{vector\_playlists.c}!vector\_create@{vector\_create}}
+\index{vector\_create@{vector\_create}!vector\_playlists.c@{vector\_playlists.c}}
+\doxysubsubsection{\texorpdfstring{vector\_create()}{vector\_create()}}
+{\footnotesize\ttfamily \label{vector__playlists_8c_ab784ca1313b35820c6e4c79863fe00a1} 
+\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}} vector\+\_\+create (\begin{DoxyParamCaption}\item[{unsigned}]{capacidade}{}\end{DoxyParamCaption})}
+
+\Hypertarget{vector__playlists_8c_af4b2341ad5d05d2c1b058181c71756c8}\index{vector\_playlists.c@{vector\_playlists.c}!vector\_destroy@{vector\_destroy}}
+\index{vector\_destroy@{vector\_destroy}!vector\_playlists.c@{vector\_playlists.c}}
+\doxysubsubsection{\texorpdfstring{vector\_destroy()}{vector\_destroy()}}
+{\footnotesize\ttfamily \label{vector__playlists_8c_af4b2341ad5d05d2c1b058181c71756c8} 
+void vector\+\_\+destroy (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}}]{x}{}\end{DoxyParamCaption})}
+
+\Hypertarget{vector__playlists_8c_a8d97d163b0b26489162bc45aeb30d797}\index{vector\_playlists.c@{vector\_playlists.c}!vector\_empty@{vector\_empty}}
+\index{vector\_empty@{vector\_empty}!vector\_playlists.c@{vector\_playlists.c}}
+\doxysubsubsection{\texorpdfstring{vector\_empty()}{vector\_empty()}}
+{\footnotesize\ttfamily \label{vector__playlists_8c_a8d97d163b0b26489162bc45aeb30d797} 
+int vector\+\_\+empty (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}}]{x}{}\end{DoxyParamCaption})}
+
+\Hypertarget{vector__playlists_8c_a8125f69dd8667557853e4e07f58a93bd}\index{vector\_playlists.c@{vector\_playlists.c}!vector\_name\_consult@{vector\_name\_consult}}
+\index{vector\_name\_consult@{vector\_name\_consult}!vector\_playlists.c@{vector\_playlists.c}}
+\doxysubsubsection{\texorpdfstring{vector\_name\_consult()}{vector\_name\_consult()}}
+{\footnotesize\ttfamily \label{vector__playlists_8c_a8125f69dd8667557853e4e07f58a93bd} 
+int vector\+\_\+name\+\_\+consult (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}}]{x}{, }\item[{unsigned}]{i}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{nome}{, }\item[{size\+\_\+t}]{max\+\_\+len}{}\end{DoxyParamCaption})}
+
+\Hypertarget{vector__playlists_8c_a4c4076abcd2a20829e86118e7c5b5181}\index{vector\_playlists.c@{vector\_playlists.c}!vector\_pop\_back@{vector\_pop\_back}}
+\index{vector\_pop\_back@{vector\_pop\_back}!vector\_playlists.c@{vector\_playlists.c}}
+\doxysubsubsection{\texorpdfstring{vector\_pop\_back()}{vector\_pop\_back()}}
+{\footnotesize\ttfamily \label{vector__playlists_8c_a4c4076abcd2a20829e86118e7c5b5181} 
+int vector\+\_\+pop\+\_\+back (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}}]{x}{}\end{DoxyParamCaption})}
+
+\Hypertarget{vector__playlists_8c_a8b1d850527018cd02b620f3fa7b76c98}\index{vector\_playlists.c@{vector\_playlists.c}!vector\_push\_back@{vector\_push\_back}}
+\index{vector\_push\_back@{vector\_push\_back}!vector\_playlists.c@{vector\_playlists.c}}
+\doxysubsubsection{\texorpdfstring{vector\_push\_back()}{vector\_push\_back()}}
+{\footnotesize\ttfamily \label{vector__playlists_8c_a8b1d850527018cd02b620f3fa7b76c98} 
+int vector\+\_\+push\+\_\+back (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}}]{x}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{val}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{nome}{}\end{DoxyParamCaption})}
+
+\Hypertarget{vector__playlists_8c_aa8c77c3528883e07f0bc21cb2dbd1fd9}\index{vector\_playlists.c@{vector\_playlists.c}!vector\_replace@{vector\_replace}}
+\index{vector\_replace@{vector\_replace}!vector\_playlists.c@{vector\_playlists.c}}
+\doxysubsubsection{\texorpdfstring{vector\_replace()}{vector\_replace()}}
+{\footnotesize\ttfamily \label{vector__playlists_8c_aa8c77c3528883e07f0bc21cb2dbd1fd9} 
+int vector\+\_\+replace (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}}]{x}{, }\item[{unsigned}]{i}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{val}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{nome}{}\end{DoxyParamCaption})}
+
+\Hypertarget{vector__playlists_8c_a9f24085fa818dd9b2a341767e33a6722}\index{vector\_playlists.c@{vector\_playlists.c}!vector\_size@{vector\_size}}
+\index{vector\_size@{vector\_size}!vector\_playlists.c@{vector\_playlists.c}}
+\doxysubsubsection{\texorpdfstring{vector\_size()}{vector\_size()}}
+{\footnotesize\ttfamily \label{vector__playlists_8c_a9f24085fa818dd9b2a341767e33a6722} 
+long int vector\+\_\+size (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{vector__playlists_8h_aca372fb788f6b6c64faff8cd1e156fb2}{Vector}}}]{x}{}\end{DoxyParamCaption})}
+

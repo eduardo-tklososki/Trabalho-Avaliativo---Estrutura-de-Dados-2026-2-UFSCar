@@ -1,0 +1,82 @@
+\doxysection{pilha\+\_\+historico.\+c File Reference}
+\hypertarget{pilha__historico_8c}{}\label{pilha__historico_8c}\index{pilha\_historico.c@{pilha\_historico.c}}
+{\ttfamily \+\#include $<$stdio.\+h$>$}\newline
+{\ttfamily \+\#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \+\#include "{}pilha\+\_\+historico.\+h"{}}\newline
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{structstack__}{stack\_}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}} \doxymbox{\hyperlink{pilha__historico_8c_afe6bab6608857a6b433812d6f178d894}{stack\+\_\+create}} (unsigned capacity)
+\item 
+void \doxymbox{\hyperlink{pilha__historico_8c_a4daa27d382ef8986efd32fc2f7ea8ab6}{stack\+\_\+destroy}} (\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}} x)
+\item 
+int \doxymbox{\hyperlink{pilha__historico_8c_af5162fd9b635b9a508ba387bac96f5ce}{stack\+\_\+empty}} (\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}} x)
+\item 
+int \doxymbox{\hyperlink{pilha__historico_8c_ad1f464d770c3d1d61673c075670d115e}{stack\+\_\+full}} (\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}} x)
+\item 
+long int \doxymbox{\hyperlink{pilha__historico_8c_a0479982831752ee3b511e51830d95848}{stack\+\_\+size}} (\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}} x)
+\item 
+int \doxymbox{\hyperlink{pilha__historico_8c_afeaf6fe5120c39b93551663eaaeab597}{stack\+\_\+push}} (\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}} x, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} musica)
+\item 
+int \doxymbox{\hyperlink{pilha__historico_8c_a2cbacfa22294f400c95a8f094529c84b}{stack\+\_\+top}} (\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}} x, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}musica)
+\item 
+int \doxymbox{\hyperlink{pilha__historico_8c_a28de4cbda43e802b9a0df59b2166c729}{stack\+\_\+pop}} (\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}} x, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}musica)
+\end{DoxyCompactItemize}
+
+
+\label{pilha__historico_8c_doc-func-members}
+\Hypertarget{pilha__historico_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{pilha__historico_8c_afe6bab6608857a6b433812d6f178d894}\index{pilha\_historico.c@{pilha\_historico.c}!stack\_create@{stack\_create}}
+\index{stack\_create@{stack\_create}!pilha\_historico.c@{pilha\_historico.c}}
+\doxysubsubsection{\texorpdfstring{stack\_create()}{stack\_create()}}
+{\footnotesize\ttfamily \label{pilha__historico_8c_afe6bab6608857a6b433812d6f178d894} 
+\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}} stack\+\_\+create (\begin{DoxyParamCaption}\item[{unsigned}]{capacity}{}\end{DoxyParamCaption})}
+
+\Hypertarget{pilha__historico_8c_a4daa27d382ef8986efd32fc2f7ea8ab6}\index{pilha\_historico.c@{pilha\_historico.c}!stack\_destroy@{stack\_destroy}}
+\index{stack\_destroy@{stack\_destroy}!pilha\_historico.c@{pilha\_historico.c}}
+\doxysubsubsection{\texorpdfstring{stack\_destroy()}{stack\_destroy()}}
+{\footnotesize\ttfamily \label{pilha__historico_8c_a4daa27d382ef8986efd32fc2f7ea8ab6} 
+void stack\+\_\+destroy (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}}}]{x}{}\end{DoxyParamCaption})}
+
+\Hypertarget{pilha__historico_8c_af5162fd9b635b9a508ba387bac96f5ce}\index{pilha\_historico.c@{pilha\_historico.c}!stack\_empty@{stack\_empty}}
+\index{stack\_empty@{stack\_empty}!pilha\_historico.c@{pilha\_historico.c}}
+\doxysubsubsection{\texorpdfstring{stack\_empty()}{stack\_empty()}}
+{\footnotesize\ttfamily \label{pilha__historico_8c_af5162fd9b635b9a508ba387bac96f5ce} 
+int stack\+\_\+empty (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}}}]{x}{}\end{DoxyParamCaption})}
+
+\Hypertarget{pilha__historico_8c_ad1f464d770c3d1d61673c075670d115e}\index{pilha\_historico.c@{pilha\_historico.c}!stack\_full@{stack\_full}}
+\index{stack\_full@{stack\_full}!pilha\_historico.c@{pilha\_historico.c}}
+\doxysubsubsection{\texorpdfstring{stack\_full()}{stack\_full()}}
+{\footnotesize\ttfamily \label{pilha__historico_8c_ad1f464d770c3d1d61673c075670d115e} 
+int stack\+\_\+full (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}}}]{x}{}\end{DoxyParamCaption})}
+
+\Hypertarget{pilha__historico_8c_a28de4cbda43e802b9a0df59b2166c729}\index{pilha\_historico.c@{pilha\_historico.c}!stack\_pop@{stack\_pop}}
+\index{stack\_pop@{stack\_pop}!pilha\_historico.c@{pilha\_historico.c}}
+\doxysubsubsection{\texorpdfstring{stack\_pop()}{stack\_pop()}}
+{\footnotesize\ttfamily \label{pilha__historico_8c_a28de4cbda43e802b9a0df59b2166c729} 
+int stack\+\_\+pop (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}}}]{x}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{musica}{}\end{DoxyParamCaption})}
+
+\Hypertarget{pilha__historico_8c_afeaf6fe5120c39b93551663eaaeab597}\index{pilha\_historico.c@{pilha\_historico.c}!stack\_push@{stack\_push}}
+\index{stack\_push@{stack\_push}!pilha\_historico.c@{pilha\_historico.c}}
+\doxysubsubsection{\texorpdfstring{stack\_push()}{stack\_push()}}
+{\footnotesize\ttfamily \label{pilha__historico_8c_afeaf6fe5120c39b93551663eaaeab597} 
+int stack\+\_\+push (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}}}]{x}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}}}]{musica}{}\end{DoxyParamCaption})}
+
+\Hypertarget{pilha__historico_8c_a0479982831752ee3b511e51830d95848}\index{pilha\_historico.c@{pilha\_historico.c}!stack\_size@{stack\_size}}
+\index{stack\_size@{stack\_size}!pilha\_historico.c@{pilha\_historico.c}}
+\doxysubsubsection{\texorpdfstring{stack\_size()}{stack\_size()}}
+{\footnotesize\ttfamily \label{pilha__historico_8c_a0479982831752ee3b511e51830d95848} 
+long int stack\+\_\+size (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}}}]{x}{}\end{DoxyParamCaption})}
+
+\Hypertarget{pilha__historico_8c_a2cbacfa22294f400c95a8f094529c84b}\index{pilha\_historico.c@{pilha\_historico.c}!stack\_top@{stack\_top}}
+\index{stack\_top@{stack\_top}!pilha\_historico.c@{pilha\_historico.c}}
+\doxysubsubsection{\texorpdfstring{stack\_top()}{stack\_top()}}
+{\footnotesize\ttfamily \label{pilha__historico_8c_a2cbacfa22294f400c95a8f094529c84b} 
+int stack\+\_\+top (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{pilha__historico_8h_aa59eba96f4377a23a2ec64e1552e4b07}{Stack}}}]{x}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{musica}{}\end{DoxyParamCaption})}
+

@@ -1,0 +1,18 @@
+var searchData=
+[
+  ['v_0',['v',['../structdeque__.html#aa50a0fd5a5246218bd0f88c430eec26c',1,'deque_::v'],['../structstack__.html#aa50a0fd5a5246218bd0f88c430eec26c',1,'stack_::v'],['../structvector__.html#a3a1a6eb0ffebc02a75dbb2855b2f59a4',1,'vector_::v']]],
+  ['vector_1',['Vector',['../vector__playlists_8h.html#aca372fb788f6b6c64faff8cd1e156fb2',1,'vector_playlists.h']]],
+  ['vector_5f_2',['vector_',['../structvector__.html',1,'']]],
+  ['vector_5fconsult_3',['vector_consult',['../vector__playlists_8c.html#a9e2c71e04914ec3334b573bd230cb7c2',1,'vector_consult(Vector x, unsigned i, List **val):&#160;vector_playlists.c'],['../vector__playlists_8h.html#a9e2c71e04914ec3334b573bd230cb7c2',1,'vector_consult(Vector x, unsigned i, List **val):&#160;vector_playlists.c']]],
+  ['vector_5fcreate_4',['vector_create',['../vector__playlists_8c.html#ab784ca1313b35820c6e4c79863fe00a1',1,'vector_create(unsigned capacidade):&#160;vector_playlists.c'],['../vector__playlists_8h.html#ab784ca1313b35820c6e4c79863fe00a1',1,'vector_create(unsigned capacidade):&#160;vector_playlists.c']]],
+  ['vector_5fdestroy_5',['vector_destroy',['../vector__playlists_8c.html#af4b2341ad5d05d2c1b058181c71756c8',1,'vector_destroy(Vector x):&#160;vector_playlists.c'],['../vector__playlists_8h.html#af4b2341ad5d05d2c1b058181c71756c8',1,'vector_destroy(Vector x):&#160;vector_playlists.c']]],
+  ['vector_5fempty_6',['vector_empty',['../vector__playlists_8c.html#a8d97d163b0b26489162bc45aeb30d797',1,'vector_empty(Vector x):&#160;vector_playlists.c'],['../vector__playlists_8h.html#a8d97d163b0b26489162bc45aeb30d797',1,'vector_empty(Vector x):&#160;vector_playlists.c']]],
+  ['vector_5fname_5fconsult_7',['vector_name_consult',['../vector__playlists_8c.html#a8125f69dd8667557853e4e07f58a93bd',1,'vector_name_consult(Vector x, unsigned i, char *nome, size_t max_len):&#160;vector_playlists.c'],['../vector__playlists_8h.html#a8125f69dd8667557853e4e07f58a93bd',1,'vector_name_consult(Vector x, unsigned i, char *nome, size_t max_len):&#160;vector_playlists.c']]],
+  ['vector_5fplaylists_2ec_8',['vector_playlists.c',['../vector__playlists_8c.html',1,'']]],
+  ['vector_5fplaylists_2eh_9',['vector_playlists.h',['../vector__playlists_8h.html',1,'']]],
+  ['vector_5fpop_5fback_10',['vector_pop_back',['../vector__playlists_8c.html#a4c4076abcd2a20829e86118e7c5b5181',1,'vector_pop_back(Vector x):&#160;vector_playlists.c'],['../vector__playlists_8h.html#a4c4076abcd2a20829e86118e7c5b5181',1,'vector_pop_back(Vector x):&#160;vector_playlists.c']]],
+  ['vector_5fpush_5fback_11',['vector_push_back',['../vector__playlists_8c.html#a8b1d850527018cd02b620f3fa7b76c98',1,'vector_push_back(Vector x, List *val, const char *nome):&#160;vector_playlists.c'],['../vector__playlists_8h.html#a8b1d850527018cd02b620f3fa7b76c98',1,'vector_push_back(Vector x, List *val, const char *nome):&#160;vector_playlists.c']]],
+  ['vector_5freplace_12',['vector_replace',['../vector__playlists_8c.html#aa8c77c3528883e07f0bc21cb2dbd1fd9',1,'vector_replace(Vector x, unsigned i, List *val, const char *nome):&#160;vector_playlists.c'],['../vector__playlists_8h.html#aa8c77c3528883e07f0bc21cb2dbd1fd9',1,'vector_replace(Vector x, unsigned i, List *val, const char *nome):&#160;vector_playlists.c']]],
+  ['vector_5fsize_13',['vector_size',['../vector__playlists_8c.html#a9f24085fa818dd9b2a341767e33a6722',1,'vector_size(Vector x):&#160;vector_playlists.c'],['../vector__playlists_8h.html#a9f24085fa818dd9b2a341767e33a6722',1,'vector_size(Vector x):&#160;vector_playlists.c']]],
+  ['volume_14',['volume',['../struct_player_state.html#a016abda2855c77dcc1630f9d2f9f8d18',1,'PlayerState']]]
+];
