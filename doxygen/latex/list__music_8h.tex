@@ -1,0 +1,114 @@
+\doxysection{list\+\_\+music.\+h File Reference}
+\hypertarget{list__music_8h}{}\label{list__music_8h}\index{list\_music.h@{list\_music.h}}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef int \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}}
+\item 
+typedef struct \doxymbox{\hyperlink{structlist__}{list\_}} \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{list__music_8h_a8668cbe6c584fe11e610d2895f0f16c7}{list\+\_\+create}} (void)
+\item 
+void \doxymbox{\hyperlink{list__music_8h_a2fe5a010f7476372e5c475d9b8c9def7}{list\+\_\+destroy}} (\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}l)
+\item 
+int \doxymbox{\hyperlink{list__music_8h_ae78860560265897b017a869710d53a38}{list\+\_\+empty}} (const \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}l)
+\item 
+int \doxymbox{\hyperlink{list__music_8h_a19905d5d7a6dbcb46cc9c06df7c9f0b4}{list\+\_\+consult}} (const \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}l)
+\item 
+int \doxymbox{\hyperlink{list__music_8h_a99b527e87c9a19149ec4821a2c8b0b37}{list\+\_\+first}} (const \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}l, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}music)
+\item 
+int \doxymbox{\hyperlink{list__music_8h_a2ab6003b50b5eadacebbc40924a68968}{list\+\_\+last}} (const \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}l, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}music)
+\item 
+int \doxymbox{\hyperlink{list__music_8h_a6340fa54f38ac622beb2b08e0f2cae40}{list\+\_\+insert\+\_\+first}} (\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}l, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} music)
+\item 
+int \doxymbox{\hyperlink{list__music_8h_a22af8f8466242597b941b5aad2133ffe}{list\+\_\+insert\+\_\+last}} (\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}l, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} music)
+\item 
+int \doxymbox{\hyperlink{list__music_8h_aa062145c318cad82ba8d4609b40c8dc2}{list\+\_\+remove\+\_\+first}} (\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}l, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}music)
+\item 
+int \doxymbox{\hyperlink{list__music_8h_affc0bd7aa041829d090ea8f886d7ddb4}{list\+\_\+remove\+\_\+last}} (\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}l, \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}music)
+\end{DoxyCompactItemize}
+
+
+\label{list__music_8h_doc-typedef-members}
+\Hypertarget{list__music_8h_doc-typedef-members}
+\doxysubsection{Typedef Documentation}
+\Hypertarget{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}\index{list\_music.h@{list\_music.h}!List@{List}}
+\index{List@{List}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{List}{List}}
+{\footnotesize\ttfamily \label{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755} 
+typedef struct \doxymbox{\hyperlink{structlist__}{list\_}} \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}}}
+
+\Hypertarget{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}\index{list\_music.h@{list\_music.h}!Track@{Track}}
+\index{Track@{Track}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{Track}{Track}}
+{\footnotesize\ttfamily \label{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac} 
+typedef int \doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}}}
+
+
+
+\label{list__music_8h_doc-func-members}
+\Hypertarget{list__music_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{list__music_8h_a19905d5d7a6dbcb46cc9c06df7c9f0b4}\index{list\_music.h@{list\_music.h}!list\_consult@{list\_consult}}
+\index{list\_consult@{list\_consult}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_consult()}{list\_consult()}}
+{\footnotesize\ttfamily \label{list__music_8h_a19905d5d7a6dbcb46cc9c06df7c9f0b4} 
+int list\+\_\+consult (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{l}{}\end{DoxyParamCaption})}
+
+\Hypertarget{list__music_8h_a8668cbe6c584fe11e610d2895f0f16c7}\index{list\_music.h@{list\_music.h}!list\_create@{list\_create}}
+\index{list\_create@{list\_create}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_create()}{list\_create()}}
+{\footnotesize\ttfamily \label{list__music_8h_a8668cbe6c584fe11e610d2895f0f16c7} 
+\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*} list\+\_\+create (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{list__music_8h_a2fe5a010f7476372e5c475d9b8c9def7}\index{list\_music.h@{list\_music.h}!list\_destroy@{list\_destroy}}
+\index{list\_destroy@{list\_destroy}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_destroy()}{list\_destroy()}}
+{\footnotesize\ttfamily \label{list__music_8h_a2fe5a010f7476372e5c475d9b8c9def7} 
+void list\+\_\+destroy (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{l}{}\end{DoxyParamCaption})}
+
+\Hypertarget{list__music_8h_ae78860560265897b017a869710d53a38}\index{list\_music.h@{list\_music.h}!list\_empty@{list\_empty}}
+\index{list\_empty@{list\_empty}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_empty()}{list\_empty()}}
+{\footnotesize\ttfamily \label{list__music_8h_ae78860560265897b017a869710d53a38} 
+int list\+\_\+empty (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{l}{}\end{DoxyParamCaption})}
+
+\Hypertarget{list__music_8h_a99b527e87c9a19149ec4821a2c8b0b37}\index{list\_music.h@{list\_music.h}!list\_first@{list\_first}}
+\index{list\_first@{list\_first}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_first()}{list\_first()}}
+{\footnotesize\ttfamily \label{list__music_8h_a99b527e87c9a19149ec4821a2c8b0b37} 
+int list\+\_\+first (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{music}{}\end{DoxyParamCaption})}
+
+\Hypertarget{list__music_8h_a6340fa54f38ac622beb2b08e0f2cae40}\index{list\_music.h@{list\_music.h}!list\_insert\_first@{list\_insert\_first}}
+\index{list\_insert\_first@{list\_insert\_first}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_insert\_first()}{list\_insert\_first()}}
+{\footnotesize\ttfamily \label{list__music_8h_a6340fa54f38ac622beb2b08e0f2cae40} 
+int list\+\_\+insert\+\_\+first (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}}}]{music}{}\end{DoxyParamCaption})}
+
+\Hypertarget{list__music_8h_a22af8f8466242597b941b5aad2133ffe}\index{list\_music.h@{list\_music.h}!list\_insert\_last@{list\_insert\_last}}
+\index{list\_insert\_last@{list\_insert\_last}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_insert\_last()}{list\_insert\_last()}}
+{\footnotesize\ttfamily \label{list__music_8h_a22af8f8466242597b941b5aad2133ffe} 
+int list\+\_\+insert\+\_\+last (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}}}]{music}{}\end{DoxyParamCaption})}
+
+\Hypertarget{list__music_8h_a2ab6003b50b5eadacebbc40924a68968}\index{list\_music.h@{list\_music.h}!list\_last@{list\_last}}
+\index{list\_last@{list\_last}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_last()}{list\_last()}}
+{\footnotesize\ttfamily \label{list__music_8h_a2ab6003b50b5eadacebbc40924a68968} 
+int list\+\_\+last (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{music}{}\end{DoxyParamCaption})}
+
+\Hypertarget{list__music_8h_aa062145c318cad82ba8d4609b40c8dc2}\index{list\_music.h@{list\_music.h}!list\_remove\_first@{list\_remove\_first}}
+\index{list\_remove\_first@{list\_remove\_first}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_remove\_first()}{list\_remove\_first()}}
+{\footnotesize\ttfamily \label{list__music_8h_aa062145c318cad82ba8d4609b40c8dc2} 
+int list\+\_\+remove\+\_\+first (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{music}{}\end{DoxyParamCaption})}
+
+\Hypertarget{list__music_8h_affc0bd7aa041829d090ea8f886d7ddb4}\index{list\_music.h@{list\_music.h}!list\_remove\_last@{list\_remove\_last}}
+\index{list\_remove\_last@{list\_remove\_last}!list\_music.h@{list\_music.h}}
+\doxysubsubsection{\texorpdfstring{list\_remove\_last()}{list\_remove\_last()}}
+{\footnotesize\ttfamily \label{list__music_8h_affc0bd7aa041829d090ea8f886d7ddb4} 
+int list\+\_\+remove\+\_\+last (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{list__music_8h_a63bbd7dbf123568cfaca83fe54eb5755}{List}} \texorpdfstring{$\ast$}{*}}]{l}{, }\item[{\doxymbox{\hyperlink{list__music_8h_a26fb855cfc7c3bf14eca98891c9e50ac}{Track}} \texorpdfstring{$\ast$}{*}}]{music}{}\end{DoxyParamCaption})}
+
