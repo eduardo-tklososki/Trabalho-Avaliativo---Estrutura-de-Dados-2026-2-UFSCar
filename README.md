@@ -22,7 +22,7 @@
 
 <br>
 
-*Instruções de Compilação e Execução:*\
+*Instruções de Compilação e Execução:*
 
 *NO WINDOWS*\
  Para compilar e executar o Player de Música, é necessário ter um compilador GCC (MinGW no Windows) e a biblioteca raylib instalada no ambiente.
