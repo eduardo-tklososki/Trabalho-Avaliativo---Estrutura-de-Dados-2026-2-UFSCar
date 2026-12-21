@@ -12,11 +12,11 @@ void deque_clear(Deque d);
 int deque_empty(Deque d);
 long int deque_size(Deque d);
 
-int deque_push_front(Deque d, Music m);
-int deque_push_back(Deque d, Music m);
-int deque_pop_front(Deque d, Music *m);
-int deque_pop_back(Deque d, Music *m);
-int deque_front(Deque d, Music *m);
-int deque_back(Deque d, Music *m);
+int deque_push_front(Deque d, Track m);
+int deque_push_back(Deque d, Track m);
+int deque_pop_front(Deque d, Track *m);
+int deque_pop_back(Deque d, Track *m);
+int deque_front(Deque d, Track *m);
+int deque_back(Deque d, Track *m);
 
 #endif
