@@ -3,11 +3,11 @@
 
 #include "pilha_historico.h"
 
-typedef struct stack_ *Stack{
+struct stack_{
     unsigned size;
     unsigned capacity;
     int *v;
-}
+};
 
 Stack stack_create(unsigned capacity){
     if (capacity == 0) return NULL;
@@ -50,7 +50,7 @@ int stack_push(Stack x, int musica){
 
 }
 
-nt stack_top(Stack x, int *musica){
+int stack_top(Stack x, int *musica){
     if (x == NULL || musica == NULL || stack_empty(x)) return 0;
     *musica = x->v[x->size-1];
     return 1;
@@ -61,6 +61,4 @@ int stack_pop(Stack x, int *musica){
     if (!stack_top(x, musica)) return 0;
     x->size--;
     return 1;
-}
-
 }

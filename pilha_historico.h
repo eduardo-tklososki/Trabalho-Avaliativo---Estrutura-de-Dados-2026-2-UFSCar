@@ -8,9 +8,9 @@ void stack_destroy(Stack x);
 int stack_empty(Stack x);
 int stack_full(Stack x);
 long int stack_size(Stack x);
-int stack_push(Stack x, int *musica);
+int stack_push(Stack x, int musica);
 int stack_pop(Stack x, int *musica);
-int stack_pop(Stack x, int *musica);
+int stack_top(Stack x, int *musica);
 
 #endif
 

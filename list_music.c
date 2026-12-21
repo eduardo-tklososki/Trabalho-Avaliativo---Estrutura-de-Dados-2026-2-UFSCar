@@ -62,7 +62,7 @@ int list_empty(const List *l){
     return l == NULL || l->size == 0;
 }
 
-int list_size(const List *l){
+int list_consult(const List *l){
     return l == NULL ? 0 : l->size;
 }
 
@@ -137,8 +137,7 @@ int list_remove_last(List *l, Track *music){
     return 1;
 }
 
-    int list_skip(List *l, Track *music){
-    if(l == NULL || l->size <= 1 || music == NULL) return;
-
-
+int list_skip(const List *l, Track *music){
+    if(l == NULL || l->size <= 1 || music == NULL) return 0;
+    return 0;
 }

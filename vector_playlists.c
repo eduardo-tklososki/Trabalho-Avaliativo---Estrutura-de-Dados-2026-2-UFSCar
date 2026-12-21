@@ -113,7 +113,7 @@ int vector_pop_back(Vector x){
 	return 1;
 }
 	
-int vector_name_consulte(Vector x, unsigned i, char nome[]){
+int vector_name_consult(Vector x, unsigned i, char nome[]){
     if (x == NULL || nome == NULL || i >= x->size)
         return 0;
     strcpy(nome, x->v[i].name);
