@@ -8,6 +8,10 @@ static bool clicou(Rectangle area, Vector2 mouse) {
     return CheckCollisionPointRec(mouse, area) && IsMouseButtonPressed(MOUSE_BUTTON_LEFT);
 }
 
+static bool playlist_protegida(const char *nome) {
+    return strcmp(nome, "Favoritas") == 0 || strcmp(nome, "Tocar Todas") == 0;
+}
+
 static void limpar_stream(PlayerState *p) {
     if (p->stream_ativo) {
         StopMusicStream(p->stream);
@@ -255,13 +259,38 @@ void player_update(PlayerState *p) {
         return;
     }
 
+
     long int total_pl = vector_size(p->playlists);
+    char nome_pl[101];
     for (long int i = 0; i < total_pl && i < 8; i++) {
-        Rectangle item = { 24, 70.0f + i * 48.0f, 212, 40 };
+        bool protegida = false;
+        if (vector_name_consult(p->playlists, (unsigned)i, nome_pl, sizeof(nome_pl))) {
+            protegida = playlist_protegida(nome_pl);
+        }
+
+        Rectangle item = { 24, 70.0f + i * 48.0f, protegida ? 212.0f : 174.0f, 40 };
+
+        if (!protegida) {
+            Rectangle btn_del = { 202, 74.0f + i * 48.0f, 32, 32 };
+            if (clicou(btn_del, mouse)) {
+                if (vector_remove(p->playlists, (unsigned)i)) {
+                    if ((int)i == p->playlist_atual) {
+                        p->playlist_atual = -1;
+                    } else if ((int)i < p->playlist_atual) {
+                        p->playlist_atual--;
+                    }
+                }
+                break;
+            }
+        }
+
         if (clicou(item, mouse)) {
             carregar_playlist(p, (unsigned)i);
         }
     }
+
+    
+
 
     Rectangle btn_nova_pl = { 24, 490, 212, 36 };
     if (clicou(btn_nova_pl, mouse)) {
@@ -332,20 +361,36 @@ void player_draw(const PlayerState *p) {
         DrawText("Nenhuma playlist.", 28, 75, 15, texto_sec);
     } else {
         char nome_pl[101];
+        Color cor_del_hover = { 210, 65, 65, 255 };
+
         for (long int i = 0; i < total_pl && i < 8; i++) {
-            Rectangle item = { 24, 70.0f + i * 48.0f, 212, 40 };
-            bool sel = ((int)i == p->playlist_atual);
+            bool tem_nome = vector_name_consult(p->playlists, (unsigned)i, nome_pl, sizeof(nome_pl));
+            bool protegida = tem_nome && playlist_protegida(nome_pl);
+
+            Rectangle item = { 24, 70.0f + i * 48.0f, protegida ? 212.0f : 174.0f, 40 };
+            bool sel     = ((int)i == p->playlist_atual);
             bool em_cima = !p->criando_playlist && CheckCollisionPointRec(mouse, item);
 
             Color cor_item = sel ? destaque : (em_cima ? hover_cor : card);
-            Color cor_txt = sel ? fundo : texto;
+            Color cor_txt  = sel ? fundo : texto;
 
             DrawRectangleRounded(item, 0.2f, 6, cor_item);
-            if (vector_name_consult(p->playlists, (unsigned)i, nome_pl, sizeof(nome_pl))) {
+            if (tem_nome) {
+                BeginScissorMode((int)item.x, (int)item.y, (int)item.width - 6, (int)item.height);
                 DrawText(nome_pl, (int)item.x + 12, (int)item.y + 11, 16, cor_txt);
+                EndScissorMode();
+            }
+
+            if (!protegida) {
+                Rectangle btn_del = { 202, 74.0f + i * 48.0f, 32, 32 };
+                bool del_hov = !p->criando_playlist && CheckCollisionPointRec(mouse, btn_del);
+                DrawRectangleRounded(btn_del, 0.25f, 6, del_hov ? cor_del_hover : card);
+                DrawText("X", (int)btn_del.x + 11, (int)btn_del.y + 8, 16, del_hov ? texto : texto_sec);
             }
         }
     }
+
+
 
     Rectangle btn_nova_pl = { 24, 490, 212, 36 };
     DrawRectangleRounded(btn_nova_pl, 0.2f, 6,
